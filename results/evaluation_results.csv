@@ -1,0 +1,11 @@
+case,message,expected_category,predicted_category,expected_escalation,predicted_escalation,pass,draft_response
+1,My package is late,delivery,delivery,False,False,True,I'm sorry for the delivery delay. Please share your order reference so we can check tracking and the estimated delivery date.
+2,I want a refund,refund,refund,False,False,True,I can help with your refund request. Please provide your order reference so eligibility can be checked. Approved refunds are returned to the original payment method; I can't promise an exact processing date.
+3,I need to return an item,return,return,False,False,True,You may be able to request a return within 30 days of delivery if the item is unused and in its original packaging. Please share your order reference so eligibility can be checked.
+4,The item arrived broken,damaged item,damaged item,True,True,True,I'm sorry your item arrived damaged. Please share your order reference and a photo of the damage so our team can review the next step. I won't promise a replacement before verification.
+5,I was charged twice,payment,payment,True,True,True,"I'm sorry about the payment issue. Please share your order reference and the payment status shown by your bank. Do not send your full card number, password, or security code."
+6,Someone hacked my account,account security,account security,True,True,True,I'm sorry this happened. Please do not share your password or one-time code. I am routing this to a security specialist for urgent review.
+7,I am upset nobody replied,complaint,complaint,False,False,True,Thanks for contacting support. Please share your order reference and a few details about the issue so I can guide you to the right next step.
+8,Where is my tracking package,delivery,delivery,False,False,True,I'm sorry for the delivery delay. Please share your order reference so we can check tracking and the estimated delivery date.
+9,I forgot my password,account security,account security,True,True,True,I'm sorry this happened. Please do not share your password or one-time code. I am routing this to a security specialist for urgent review.
+10,My payment failed,payment,payment,True,True,True,"I'm sorry about the payment issue. Please share your order reference and the payment status shown by your bank. Do not send your full card number, password, or security code."

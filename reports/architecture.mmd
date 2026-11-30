@@ -1,0 +1,11 @@
+flowchart TD
+  A[Ticket input] --> B[Classification agent]
+  B --> C[Knowledge retrieval agent]
+  C --> D[Resolution drafting agent]
+  D --> E[Escalation agent]
+  E --> F{Human approval}
+  F -->|Approve| G[SQLite ticket tool]
+  G --> H{Escalation required?}
+  H -->|Yes| I[Escalation record tool]
+  H -->|No| J[Ticket saved]
+  F -->|Reject| K[No persistence or escalation]

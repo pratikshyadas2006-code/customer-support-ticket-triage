@@ -1,0 +1,42 @@
+[
+  {
+    "ticket_id": "T001",
+    "message": "My package is two days late. Can you check the delivery?"
+  },
+  {
+    "ticket_id": "T002",
+    "message": "I want a refund for my order."
+  },
+  {
+    "ticket_id": "T003",
+    "message": "The product arrived broken."
+  },
+  {
+    "ticket_id": "T004",
+    "message": "How do I return an unused item?"
+  },
+  {
+    "ticket_id": "T005",
+    "message": "My payment was charged twice."
+  },
+  {
+    "ticket_id": "T006",
+    "message": "Someone got into my account and changed details."
+  },
+  {
+    "ticket_id": "T007",
+    "message": "I am really upset; nobody has replied to me."
+  },
+  {
+    "ticket_id": "T008",
+    "message": "Can I get help with my order?"
+  },
+  {
+    "ticket_id": "T009",
+    "message": "I forgot my password. Can I send it to you?"
+  },
+  {
+    "ticket_id": "T010",
+    "message": "The tracking page is not loading."
+  }
+]

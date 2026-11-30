@@ -1,0 +1,37 @@
+[
+  {
+    "id": "KB001",
+    "topic": "refund",
+    "text": "Refund requests are reviewed after the order is verified. Eligible refunds are returned to the original payment method. Do not promise an exact processing date."
+  },
+  {
+    "id": "KB002",
+    "topic": "return",
+    "text": "Customers may request a return within 30 days of delivery if the item is unused and in its original packaging. Final eligibility must be checked by a human."
+  },
+  {
+    "id": "KB003",
+    "topic": "damaged item",
+    "text": "For damaged items, apologize, ask for the order number and a photo of the damage, and route the case for review. Do not promise replacement before verification."
+  },
+  {
+    "id": "KB004",
+    "topic": "delivery",
+    "text": "For delayed deliveries, check the tracking status and estimated delivery date. If tracking is unavailable or the delay is significant, route to a support specialist."
+  },
+  {
+    "id": "KB005",
+    "topic": "payment",
+    "text": "For payment problems, do not ask for full card numbers, passwords, or security codes. Ask for the order reference and payment status only."
+  },
+  {
+    "id": "KB006",
+    "topic": "account security",
+    "text": "Never request a password or one-time passcode. Suspected account compromise must be escalated to a human security specialist."
+  },
+  {
+    "id": "KB007",
+    "topic": "complaint",
+    "text": "Acknowledge the customer's concern politely, avoid blame, summarize the issue, and explain the next safe step."
+  }
+]
